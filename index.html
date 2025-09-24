@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ar">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quiz App</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="quiz-container">
+      <h1>
+        <img src="images/refresh.png" alt="" class="refreshimg" />
+        Quiz App
+        <p class="count">1/10</p>
+      </h1>
+
+      <!-- صندوق السؤال -->
+      <div id="quiz-box">
+        <div id="question-box">
+          <h2 id="question">هنا يظهر السؤال</h2>
+          <ul id="options">
+            <!-- الخيارات تضاف من JS -->
+            <li>1</li>
+            <li>1</li>
+            <li>1</li>
+            <li>1</li>
+          </ul>
+        </div>
+
+        <!-- أزرار التحكم -->
+        <div class="controls">
+          <button id="next-btn">التالي</button>
+        </div>
+      </div>
+
+      <!-- شاشة النتيجة -->
+      <div id="result-box" class="hidden">
+        <h2>انتهى الاختبار </h2>
+        <p id="score-text">لقد حصلت على <p class="restult"></p> </p>
+        <p id="best-score">أفضل نتيجة: <p class="bestresult"></p></p>
+        <button id="retry-btn">إعادة المحاولة</button>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
